@@ -60,3 +60,12 @@ marimo export html my_notebook.py -o accident_map.html
 ## Author
 
 Albert Pálfi
+
+## AI usage
+
+Generative AI (Claude, by Anthropic) was used as a coding assistant during this project. It helped with:
+
+- building the plotly choropleth and joining the data to the state boundaries
+- setting up the environment, the Git/GitHub workflow and this README
+
+I reviewed, ran and adapted the generated code, and I checked the results against the source data. 
