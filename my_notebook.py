@@ -1,6 +1,6 @@
 import marimo
 
-__generated_with = "0.26.1"
+__generated_with = "0.25.2"
 app = marimo.App(width="medium")
 
 
@@ -24,7 +24,7 @@ def _():
 
 @app.cell
 def _(pd):
-    df_raw = pd.read_csv("deadlyaccidents.csv", sep=";", encoding="utf-8", header=None)
+    df_raw = pd.read_csv("data/deadlyaccidents.csv", sep=";", encoding="utf-8", header=None)
     return (df_raw,)
 
 
@@ -49,7 +49,8 @@ def _(df_raw):
 
 @app.cell
 def _(df_long, gdf):
-    print(set(df_long["Bundesland"]) - set(gdf["name"]))   # should be set()
+    print(set(df_long["Bundesland"]) - set(gdf["name"]))
+    return
 
 
 @app.cell
@@ -78,6 +79,7 @@ def _(df_long, gdf, px):
     fig.update_geos(fitbounds="locations", visible=False)
     fig.update_layout(margin=dict(l=0, r=0, t=40, b=0))
     fig.show()
+    return
 
 
 if __name__ == "__main__":
