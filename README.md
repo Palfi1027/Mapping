@@ -2,7 +2,7 @@
 
 # Mapping: Accidents by Austrian Bundesland
 
-Interactive choropleth map of [describe the data, e.g. deadly accidents] in the nine Austrian Bundesländer, 2016-2025, built with a marimo notebook. Values are shown as raw counts and per 1,000 inhabitants.
+Interactive choropleth map of deadly accidents during general road use in the nine Austrian Bundesländer, 2016-2025, built with a marimo notebook. Values are shown as raw counts.
 
 ## Project structure
 
@@ -19,8 +19,8 @@ Interactive choropleth map of [describe the data, e.g. deadly accidents] in the 
 
 ## Data sources
 
-- **Accidents:** [source, publisher, download date]
-- **Population:** Statistik Austria, "Bevölkerung zu Jahresbeginn nach Bundesland" [link, download date]
+- **Accidents:** [Statistik Austria]
+- **Population:** Statistik Austria, "Bevölkerung zu Jahresbeginn nach Bundesland"
 - **Boundaries:** [GeoJSON-TopoJSON-Austria](https://github.com/ginseng666/GeoJSON-TopoJSON-Austria) (simplified, 2021)
 
 Please check the licence terms of each source before reusing the data.
@@ -55,7 +55,6 @@ marimo export html my_notebook.py -o accident_map.html
 ## Notes
 
 - The CSV files use `;` as separator and UTF-8 encoding.
-- The map is normalised by population: rate = count / population × 1,000.
 
 ## Author
 
