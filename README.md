@@ -59,4 +59,4 @@ marimo export html my_notebook.py -o accident_map.html
 
 ## Author
 
-[Your name], [course, university, semester]
+Albert Pálfi
