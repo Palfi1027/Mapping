@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE WMT_MS_Capabilities SYSTEM "http://www.statistik.at/gs-open/schemas/wms/1.1.1/WMS_MS_Capabilities.dtd">
+<WMT_MS_Capabilities version="1.1.1" updateSequence="988">
+  <Service>
+    <Name>OGC:WMS</Name>
+    <Title>Statistik Austria open.data - Straßenverkehrsunfälle</Title>
+    <Abstract>WMS der Straßenverkehrsunfälle mit Personenschaden.</Abstract>
+    <KeywordList/>
+    <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="https://www.statistik.gv.at"/>
+    <ContactInformation>
+      <ContactPersonPrimary>
+        <ContactPerson/>
+        <ContactOrganization>Bundesanstalt Statistik Ã&#150;sterreich</ContactOrganization>
+      </ContactPersonPrimary>
+      <ContactPosition/>
+      <ContactAddress>
+        <AddressType>Guglgasse 13</AddressType>
+        <Address/>
+        <City>Wien</City>
+        <StateOrProvince/>
+        <PostCode>1110</PostCode>
+        <Country>Austria</Country>
+      </ContactAddress>
+      <ContactVoiceTelephone/>
+      <ContactFacsimileTelephone/>
+      <ContactElectronicMailAddress>geoinformation@statistik.gv.at</ContactElectronicMailAddress>
+    </ContactInformation>
+    <Fees>none</Fees>
+    <AccessConstraints>none</AccessConstraints>
+  </Service>
+  <Capability>
+    <Request>
+      <GetCapabilities>
+        <Format>application/vnd.ogc.wms_xml</Format>
+        <Format>text/xml</Format>
+        <DCPType>
+          <HTTP>
+            <Get>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Get>
+            <Post>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Post>
+          </HTTP>
+        </DCPType>
+      </GetCapabilities>
+      <GetMap>
+        <Format>image/png</Format>
+        <Format>image/gif</Format>
+        <Format>image/gif;subtype=animated</Format>
+        <Format>image/jpeg</Format>
+        <DCPType>
+          <HTTP>
+            <Get>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Get>
+          </HTTP>
+        </DCPType>
+      </GetMap>
+      <GetFeatureInfo>
+        <Format>text/plain</Format>
+        <Format>application/vnd.ogc.gml</Format>
+        <Format>text/xml</Format>
+        <Format>application/vnd.ogc.gml/3.1.1</Format>
+        <Format>text/xml; subtype=gml/3.1.1</Format>
+        <Format>text/html</Format>
+        <Format>application/json</Format>
+        <DCPType>
+          <HTTP>
+            <Get>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Get>
+            <Post>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Post>
+          </HTTP>
+        </DCPType>
+      </GetFeatureInfo>
+      <DescribeLayer>
+        <Format>application/vnd.ogc.wms_xml</Format>
+        <DCPType>
+          <HTTP>
+            <Get>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Get>
+          </HTTP>
+        </DCPType>
+      </DescribeLayer>
+      <GetLegendGraphic>
+        <Format>image/png</Format>
+        <Format>image/jpeg</Format>
+        <Format>application/json</Format>
+        <Format>image/gif</Format>
+        <DCPType>
+          <HTTP>
+            <Get>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Get>
+          </HTTP>
+        </DCPType>
+      </GetLegendGraphic>
+      <GetStyles>
+        <Format>application/vnd.ogc.sld+xml</Format>
+        <DCPType>
+          <HTTP>
+            <Get>
+              <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?SERVICE=WMS&amp;"/>
+            </Get>
+          </HTTP>
+        </DCPType>
+      </GetStyles>
+    </Request>
+    <Exception>
+      <Format>application/vnd.ogc.se_xml</Format>
+      <Format>application/vnd.ogc.se_inimage</Format>
+      <Format>application/vnd.ogc.se_blank</Format>
+      <Format>application/json</Format>
+    </Exception>
+    <UserDefinedSymbolization SupportSLD="1" UserLayer="1" UserStyle="1" RemoteWFS="1"/>
+    <Layer>
+      <Title>Statistik Austria open.data - Straßenverkehrsunfälle</Title>
+      <Abstract>WMS der Straßenverkehrsunfälle mit Personenschaden.</Abstract>
+      <!--Limited list of EPSG projections:-->
+      <SRS>EPSG:4326</SRS>
+      <SRS>EPSG:31287</SRS>
+      <SRS>EPSG:3857</SRS>
+      <SRS>EPSG:3035</SRS>
+      <SRS>EPSG:31251</SRS>
+      <SRS>EPSG:31252</SRS>
+      <SRS>EPSG:31253</SRS>
+      <SRS>EPSG:31254</SRS>
+      <SRS>EPSG:31255</SRS>
+      <SRS>EPSG:31256</SRS>
+      <SRS>EPSG:31257</SRS>
+      <SRS>EPSG:31258</SRS>
+      <SRS>EPSG:31259</SRS>
+      <SRS>EPSG:31281</SRS>
+      <SRS>EPSG:31282</SRS>
+      <SRS>EPSG:31283</SRS>
+      <SRS>EPSG:31284</SRS>
+      <SRS>EPSG:31285</SRS>
+      <SRS>EPSG:31286</SRS>
+      <SRS>EPSG:31288</SRS>
+      <SRS>EPSG:31289</SRS>
+      <SRS>EPSG:31290</SRS>
+      <LatLonBoundingBox minx="9.5356622816664" miny="46.37279" maxx="17.146997459271063" maxy="49.007521839999995"/>
+      <Layer queryable="1" opaque="0">
+        <Name>UDM_POINT</Name>
+        <Title>Strassenverkehrsunfaelle mit Personenschaden</Title>
+        <Abstract>jahr: Jahr&#13;
+monat: Monat (1=Jaenner,...,12=Dezember)&#13;
+wochentag: Wochentag ( 0=Sonntag,...,6=Samstag)&#13;
+stunde: Stunde (0=0:00-0:59, 1=1:00-1:59, 23=23:00-23:59)&#13;
+u_wgs84x: X-Koordnate WGS84&#13;
+u_wgs84y: Y-Koordnate WGS84&#13;
+geom_3857: &#13;
+u_gemnr: Gemeindekennziffer&#13;
+u_gemnr2: Gemeindekecode&#13;
+u_gemname: Gemeindename&#13;
+u_bdl: Bundesland (1= Bgld, 2= Ktn,9=Wien)&#13;
+u_gebiet: 0=Freiland,1=Ortsgebiet&#13;
+u_wetter: 0=Heiter/bedeckt, 1=Regen, Niesel, 2=Hagel, Eisregen, 4=Schneefall, 5=Nebel, 6=Starker Wind&#13;
+u_licht: 2=Tageslicht, 3=Daemmerung, 4=Dunkelheit&#13;
+u_licht_tag: 0/1&#13;
+u_licht_daemmerung: 0/1&#13;
+u_licht_dunkel: 0/1&#13;
+u_licht_null: 0/1&#13;
+u_strzust: 1=Trockene Fahrbahn, 2=Nasse Fahrbahn, 3=Sand, Splitt auf der Fahrbahn, 4=Winterliche Bedingungen (Eis, Schnee/-matsch), 7=Sonstiger Zustand (z.B. oel, Erde)&#13;
+o1_strart: 1=Autobahn, 2=Schnellstrasse, 3=Landesstrasse B, 4=Landesstrasse L, 5=Sonstige Strasse (inkl. Gemeindestrasse, oeffentliche Privatstrassen)&#13;
+u_unf_typ_mittel: 1=Abkommen rechts, 2=Abkommen links, 3=Abkommen bei Kreuzung, Fahrbahnverzweigung oder Ausfahrt, 4=Rueckwaertsfahren oder Umkehren, 5=Sturz vom oder im Fahrzeug, 6=Auffahren, 9=Sonstige Unfaelle mit nur einem Beteiligten, 11=Kollision beim ueberholen, 12=Wechseln des Fahrstreifens mit und ohne Kollision, 13=Auffahren auf fahrendes Fahrzeug, 14=Auffahren auf verkehrsbedingt stehendes Fahrzeug, 15=Auffahren im Kreuzungsbereich, 16=Auffahren im Kreuzungsbereich, 17=Kollision beim Rueckwaertsfahren, 18=Kollision durch Einordnen, 19=Sonstige Unfaelle im Richtungsverkehr, 21=Kollision durch Einordnen oder Zufahren, 22=Abkommen durch entgegenkommendes Fahrzeug, 23=Streifkollision, 24=Frontalkollision, 26=Frontal- oder Streifkollision beim ueberholen, 29=Sonstige Unfaelle im Begegnungsverkehr, 31=Kollision beim Rechtsabbiegen, 32=Kollision beim Linksabbiegen, 33=Kollision beim Umkehren, 39=Sonstige Unfaelle beim Abbiegen oder Umkehren - richtungsgleich, 41=Kollision beim Linksabbiegen, 42=Kollision, beide Fahrzeuge biegen nach links ab, 43=Kollision bei gleichzeitigem Abbiegen, 45=Rechtsabbiegen bei besonderem Gegenverkehr, 46=Kollision beim Umkehren, 49=Sonstige Unfaelle beim Abbiegen oder Umkehren - entgegengesetzte Richtung, 51=Kollision auf der Kreuzung, 59=Sonstige Unfaelle - rechtwinkelige Kollisionen beim Queren, 61=Kollision beim Fahren in gleiche Zielrichtung, 62=Kollision beim Entgegenkommen, 63=Kollision beim Abbiegen, 69=Sonstige Unfaelle - rechtwinkelige Kollisionen beim  Abbiegen, 71=Kollision mit rechts haltendem oder parkendem Fahrzeug, 72=Kollision mit links haltendem oder parkendem Fahrzeug, 74=Kollision mit einer offenen Wagentuere, 79=Sonstige Unfaelle mit haltenden oder parkenden Fahrzeugen, 81=Kollision mit Fussgaenger, Fahrzeug biegt nicht ab, 82=Kollision mit Fussgaenger beim Abbiegen, 85=Kollision mit Fussgaenger auf der Fahrbahn, 87=Kollision mit Fussgaenger der auf der Fahrbahn geht, 88=Kollision mit Fussgaenger neben der Fahrbahn, 89=Sonstige Fussgaengerunfaelle, 91=Wildunfall, 92=Unfall mit sonstigen Tieren, 93=Bahnunfaelle, 94=Kollision bei Aus- oder Einfahrt, 95=Kollision mit querenden Radfahrern, 99=Sonstige Unfaelle mit zwei oder mehr Beteiligten&#13;
+u_unf_typ: &#13;
+u_cluster: 1=Abkommensunfall, 2=Frontalkollision, 3=Auffahrunfall, 4=Streifkollision, 5=Seitenanprall, 6=Wildunfall, 7=Bahnunfall, 9=Sonstige&#13;
+u_vmtl_hauptunfallursache: &#13;
+u_schutzweg: 0=kein Schutzweg, 1=Schutzweg&#13;
+u_radinfra: 0=keine Radinfrastruktur, 1=Radinfrastruktur&#13;
+u_tempolim: 0=Fahrverbot, 1=5, 2=10, 3=20, 4=30, 5=40, 6=50, 7=60, 8=70, 9=80, 10=90, 11=100, 12=110, 13=120, 14=130, 99=Nicht klassifizierbar&#13;
+u_unf_kinder: Kinderunfall&#13;
+u_unf_senioren: Senior:innenunfall&#13;
+u_unf_schulweg: Schulwegunfall&#13;
+u_maxverlgrad: 1=Unfall mit ausschliesslich Leichtverletzten, 2=Unfall mit zumindest einem Schwerverletzten, 3=Toedlicher Unfall&#13;
+u_pkw: Pkw-Unfall&#13;
+u_motorrad: Motorradunfall&#13;
+u_moped: Mopedunfall&#13;
+u_fahrrad: Fahrradunfall&#13;
+u_escooter: E-Scooterunfall&#13;
+u_fussgaenger: Fussgaenger:innenunfall&#13;
+u_lkw: LKW-Unfall&#13;
+unfgeg: Unfallgegner&#13;
+anz_lvl: Anzahl Leichtverletzte Personen&#13;
+anz_svl: Anzahl Schwerverletzte Personen&#13;
+anz_tod: Anzahl Getoetete Personen</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>UDM_POINT</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.53566229" miny="46.37279" maxx="17.14699745" maxy="49.007521839999995"/>
+        <BoundingBox SRS="EPSG:3857" minx="1061505.0704994209" miny="5840291.663977329" maxx="1908795.0247675604" maxy="6276137.789266093"/>
+        <Style>
+          <Name>UDM_POINT</Name>
+          <Title>UDM_POINT</Title>
+          <LegendURL width="193" height="360">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=UDM_POINT"/>
+          </LegendURL>
+        </Style>
+        <ScaleHint min="0.0" max="5.0E7"/>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord</Name>
+        <Title>Strassenverkehrsunfaelle mit Personenschaden ab 2013 - deprecated</Title>
+        <Abstract>Achtung wird nicht mehr aktualisiert! auf ATLAS_UNFALL_OPEN:UDM_POINT wechseln&#13;
+&#13;
+Strassenverkehrsunfaelle mit Personenschaden ab 2013&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fussgaenger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jaenner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.5356622816664" miny="46.37279000422364" maxx="17.146997459271063" maxy="49.000733189666164"/>
+        <BoundingBox SRS="EPSG:3857" minx="1061505.0695717288" miny="5840291.6646587765" maxx="1908795.0257996104" maxy="6274985.801868425"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2013</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2013</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden - 2013&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2013</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.540209761677483" miny="46.37279000422364" maxx="17.11201608919419" maxy="48.99757385965909"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062011.2927309552" miny="5840291.6646587765" maxx="1904900.9174954018" maxy="6274449.7387777"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2013"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2014</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2014</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden - 2014&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2014</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.537345161670572" miny="46.42145525430375" maxx="17.112214579194635" maxy="48.96953206957108"/>
+        <BoundingBox SRS="EPSG:3857" minx="1061692.4069168596" miny="5848146.873753366" maxx="1904923.013301179" maxy="6269693.204034158"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2014"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2015</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2015</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden - 2015&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2015</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.561112221729735" miny="46.42090795430241" maxx="17.10504234918019" maxy="48.98377284962951"/>
+        <BoundingBox SRS="EPSG:3857" minx="1064338.1439402986" miny="5848058.493394648" maxx="1904124.6043081188" maxy="6272108.434503663"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2015"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2016</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2016</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden - 2016&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2016</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.537720671671481" miny="46.42017574430164" maxx="17.10957527918889" maxy="48.993309029650476"/>
+        <BoundingBox SRS="EPSG:3857" minx="1061734.2084989485" miny="5847940.254361137" maxx="1904629.2077684887" maxy="6273726.152579952"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2016"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2017</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2017</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden - 2017&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2017</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.543653721686288" miny="46.42115571430314" maxx="17.146997459271063" maxy="48.99346565964344"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062394.6726054477" miny="5848098.502635532" maxx="1908795.0257996104" maxy="6273752.725884777"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2017"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2018</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2018</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden - 2018&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2018</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.5356622816664" miny="46.4208755543026" maxx="17.111924309193988" maxy="49.000733189666164"/>
+        <BoundingBox SRS="EPSG:3857" minx="1061505.0695717288" miny="5848053.2613311075" maxx="1904890.7005925144" maxy="6274985.801868425"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2018"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2019</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2019</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden -  2019&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2019</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.545601241691472" miny="46.420412834300436" maxx="17.095892169159324" maxy="48.98316418963031"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062611.4695407345" miny="5847978.540051034" maxx="1903106.0109275288" maxy="6272005.191899921"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2019"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2020</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2020</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden -  2020&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2020</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.543836321686918" miny="46.41834049429757" maxx="17.096748269161203" maxy="48.99356223964512"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062414.9995445367" miny="5847643.900750116" maxx="1903201.3115438065" maxy="6273769.111356667"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2020"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2021</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2021</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden -  2021&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>unfall_koord_2021</Keyword>
+          <Keyword>features</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.54629608169321" miny="46.42015410430169" maxx="17.109344439188376" maxy="48.992906499650076"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062688.818775911" miny="5847936.759906011" maxx="1904603.5107771766" maxy="6273657.861110537"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2021"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2022</Name>
+        <Title>Straßenverkehrsunfälle mit Personenschaden 2022</Title>
+        <Abstract>Straßenverkehrsunfälle mit Personenschaden -  2022&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fußgänger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jänner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2022</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.545367581690828" miny="46.41966885430056" maxx="17.104974859180054" maxy="48.990632599655235"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062585.458628444" miny="5847858.40147367" maxx="1904117.09135567" maxy="6273272.091601012"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2022"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2023</Name>
+        <Title>Strassenverkehrsunfaelle mit Personenschaden 2023</Title>
+        <Abstract>Strassenverkehrsunfaelle mit Personenschaden ab 2013&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fussgaenger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jaenner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2023</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.545367581690828" miny="46.41966885430056" maxx="17.104974859180054" maxy="48.990632599655235"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062585.458628444" miny="5847858.40147367" maxx="1904117.09135567" maxy="6273272.091601012"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2023"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2024</Name>
+        <Title>Strassenverkehrsunfaelle mit Personenschaden 2024</Title>
+        <Abstract>Strassenverkehrsunfaelle mit Personenschaden ab 2013&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fussgaenger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jaenner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2024</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.562628812027608" miny="46.42076487822235" maxx="17.11224878433512" maxy="48.96760484184664"/>
+        <BoundingBox SRS="EPSG:3857" minx="1064506.97" miny="5848035.389" maxx="1904926.821" maxy="6269366.4"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2024"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+      <Layer queryable="1" opaque="0">
+        <Name>unfall_koord_2025</Name>
+        <Title>Strassenverkehrsunfaelle mit Personenschaden 2025</Title>
+        <Abstract>Strassenverkehrsunfaelle mit Personenschaden ab 2013&#13;
+&lt;br&gt;&#13;
+b_verkart_fahrrad: Beteiligung Fahrrad|b_verkart_fussgaenger: Beteiligung Fussgaenger|b_verkart_motorrad: Beteiligung Motorrad|b_verkart_pkw: Beteiligung PKW|b_verkart_rest: Beteiligung sonstige Verkehrsteilnehmer|b_verkart_flag: MOTORRAD, MIX, PKW, FAHRRAD|jahr: Jahr|monat: Monat (1=Jaenner,...,12=Dezember)|periode: 0= 0 bis 6 Uhr, 1= 6 bis  9 Uhr, 2= 9 bis 12 Uhr, 3= 12 bis 15 Uhr, 4= 15 bis 18 Uhr, 5= 18 bis 24 Uhr|tag_der_woche: 0=Sonntag,...,6=Samstag|u_gebiet: 0=Freiland,1=Ortsgebiet|u_gemname: Gemeindename|u_gemnr2: Gemeindecode</Abstract>
+        <KeywordList>
+          <Keyword>features</Keyword>
+          <Keyword>unfall_koord_2025</Keyword>
+        </KeywordList>
+        <SRS>EPSG:3857</SRS>
+        <LatLonBoundingBox minx="9.548351887217096" miny="46.420872641736146" maxx="17.097862714217584" maxy="48.99352598205781"/>
+        <BoundingBox SRS="EPSG:3857" minx="1062917.67" miny="5848052.791" maxx="1903325.371" maxy="6273762.96"/>
+        <Style>
+          <Name>unfall_koord_style</Name>
+          <Title>unfall_koord_style</Title>
+          <LegendURL width="217" height="92">
+            <Format>image/png</Format>
+            <OnlineResource xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="http://www.statistik.at/gs-open/ATLAS_UNFALL_OPEN/wms?request=GetLegendGraphic&amp;version=1.1.1&amp;format=image%2Fpng&amp;width=20&amp;height=20&amp;layer=unfall_koord_2025"/>
+          </LegendURL>
+        </Style>
+      </Layer>
+    </Layer>
+  </Capability>
+</WMT_MS_Capabilities>
